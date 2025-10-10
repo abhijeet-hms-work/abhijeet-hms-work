@@ -8,9 +8,9 @@ I enjoy exploring Machine Learning, Full Stack Development, and solving real-wor
 ## 📞 Contact
 - 📱 **+91-8407834155**
 - 🌐 **[Portfolio](#)**  <!-- Add your actual portfolio link -->
+<!--
 - 💻 **[GitHub](https://github.com/abhijeet-hms-work)**
-- ✉️ abhijeet@example.com  <!-- Replace with your email -->
--->
+<!-- - ✉️ abhijeet@example.com  <!-- Replace with your email -->
 ---
 
 ## 🎓 Education
