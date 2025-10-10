@@ -11,7 +11,6 @@ I enjoy exploring Machine Learning, Full Stack Development, and solving real-wor
 <!--
 - 💻 **[GitHub](https://github.com/abhijeet-hms-work)**
 <!-- - ✉️ abhijeet@example.com  <!-- Replace with your email -->
----
 
 ## 🎓 Education
 **National Institute of Technology, Andhra Pradesh (NIT-AP)**  
